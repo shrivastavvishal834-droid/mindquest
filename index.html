@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindQuest — Padho aur Khelo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>🧠 MindQuest</h1>
+      <p>Padho, socho aur apna score badhao!</p>
+      <p>Made by: <strong>Vishal Shrivastav</strong></p>
+    </header>
+
+    <section class="card">
+      <h2>📖 Reading</h2>
+      <label for="topic-select">Topic chuno:</label>
+      <select id="topic-select">
+        <option value="space">Antariksh</option>
+        <option value="animals">Janwar</option>
+        <option value="science">Science</option>
+      </select>
+      <h3 id="reading-title"></h3>
+      <p id="reading-text"></p>
+    </section>
+
+    <section class="card">
+      <h2>🎯 Quiz</h2>
+      <p id="question"></p>
+      <div id="answers"></div>
+      <p id="feedback" aria-live="polite"></p>
+      <button id="next-button" hidden>Agla sawal</button>
+    </section>
+
+    <section class="card">
+      <h2>🃏 Memory Match</h2>
+      <p>Milte-julte emoji ke pairs dhoondo.</p>
+      <div id="memory-grid" class="memory-grid"></div>
+      <p id="memory-status" aria-live="polite"></p>
+      <button id="restart-memory">Naya game</button>
+    </section>
+
+    <p class="score">Quiz score: <span id="score">0</span></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
